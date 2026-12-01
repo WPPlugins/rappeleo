@@ -1,0 +1,41 @@
+/* Réglages > Rappeleo, aux couleurs de rappeleo.fr : encre, gris ardoise, blanc, bleu pour l'action. */
+.rappeleo { --ink: #13213a; --ink-2: #44536b; --muted: #687790; --line: #dde3ec; --paper-2: #f4f6f9; --bic: #2147c9; --ko: #b3263e; max-width: 1040px; color: var(--ink); }
+.rappeleo .rappeleo-title { padding: 18px 0 6px; margin: 0; }
+.rappeleo .rappeleo-title img { display: block; height: 32px; width: auto; }
+.rappeleo p { margin: 0; }
+
+/* État de l'installation */
+.rappeleo-etat { display: flex; gap: 14px; align-items: flex-start; margin: 18px 0 24px; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--muted); border-radius: 10px; font-size: 14px; color: var(--ink-2); }
+.rappeleo-etat-titre { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 2px !important; }
+.rappeleo-etat-point { flex: none; width: 10px; height: 10px; margin-top: 6px; border-radius: 50%; background: var(--muted); }
+.rappeleo-etat-ok { border-left-color: var(--bic); }
+.rappeleo-etat-ok .rappeleo-etat-point { background: var(--bic); box-shadow: 0 0 0 4px rgba(33, 71, 201, .15); }
+.rappeleo-etat-alerte { border-left-color: var(--ko); }
+.rappeleo-etat-alerte .rappeleo-etat-point { background: var(--ko); }
+
+/* Formulaire en deux étapes */
+.rappeleo-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 28px; align-items: start; }
+.rappeleo-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px 28px 24px; }
+.rappeleo-step { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 14px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.rappeleo-num { width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: #fff; font: 600 14px/30px ui-monospace, Menlo, monospace; text-align: center; }
+.rappeleo-label { display: block; font-size: 15px; font-weight: 600; margin: 4px 0 10px !important; color: var(--ink); }
+.rappeleo-input { width: 100%; max-width: 30em; font-size: 14px !important; padding: 6px 10px !important; border-color: #b9c2cf !important; border-radius: 6px !important; }
+.rappeleo-input:focus { border-color: var(--bic) !important; box-shadow: 0 0 0 2px rgba(33, 71, 201, .25) !important; }
+.rappeleo-help { color: var(--ink-2); font-size: 13px; line-height: 1.55; margin-top: 8px !important; }
+.rappeleo-help a { color: var(--bic); }
+.rappeleo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-top: 22px; }
+.rappeleo-actions .rappeleo-help { margin: 0 !important; }
+.rappeleo .button-primary { background: var(--bic); border-color: var(--bic); border-radius: 6px; font-weight: 600; }
+.rappeleo .button-primary:hover, .rappeleo .button-primary:focus { background: #1a39a3; border-color: #1a39a3; }
+
+/* Aperçu et suite */
+.rappeleo-aside .rappeleo-label { font: 600 11px/1.4 ui-monospace, Menlo, monospace; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 4px 0 10px !important; }
+.rappeleo-preview { position: relative; height: 180px; margin-bottom: 26px; border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 0 18px; box-sizing: border-box; overflow: hidden; }
+.rappeleo-preview-bar { display: block; height: 22px; margin: 0 -18px 16px; background: var(--paper-2); border-bottom: 1px solid var(--line); }
+.rappeleo-preview-line { display: block; height: 9px; border-radius: 5px; background: var(--line); margin-bottom: 10px; }
+.rappeleo-preview-line.short { width: 60%; }
+.rappeleo-launch { position: absolute; right: 14px; bottom: 14px; display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 999px; color: #fff; font-size: 13px; box-shadow: 0 4px 14px rgba(0, 0, 0, .18); }
+.rappeleo-ensuite { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.rappeleo-ensuite li { margin: 0; padding: 0 0 10px 14px; border-left: 2px solid var(--bic); font-size: 13px; line-height: 1.5; color: var(--ink-2); }
+.rappeleo-ensuite strong { color: var(--ink); }
+@media (max-width: 900px) { .rappeleo-grid { grid-template-columns: 1fr; } }
